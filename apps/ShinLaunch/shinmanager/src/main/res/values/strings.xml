@@ -50,7 +50,7 @@
     <string name="files_perm_body">The default SAF file browser works without All files access. This optional permission is only for the legacy advanced file mode. Enable it only if you choose to use that mode.</string>
     <string name="files_perm_limits">Android still restricts some locations (such as Android/data, Android/obb, and other apps\' private folders), even with this access.</string>
     <string name="files_perm_enable">Open advanced storage access settings</string>
-    <string name="files_perm_limited_note">SAF mode is available by default. Choose a folder with Android's system picker to browse it without granting broad storage access.</string>
+    <string name="files_perm_limited_note">SAF mode is available by default. Choose a folder with Android\'s system picker to browse it without granting broad storage access.</string>
     <string name="files_dual">Dual pane</string>
     <string name="files_hidden">Hidden files</string>
     <string name="files_sort">Sort</string>
@@ -484,4 +484,10 @@
     <string name="apk_info_signature_invalid">Invalid / unsigned</string>
     <string name="apk_info_certificate">Signer certificate SHA-256</string>
     <string name="apk_info_schemes">Signature schemes</string>
+    <string name="hex_edit_title">Edit bytes</string>
+    <string name="hex_edit_offset">Offset (decimal)</string>
+    <string name="hex_edit_bytes">New bytes (hex)</string>
+    <string name="hex_edit_warning">This overwrites bytes in the file directly. Keep a backup.</string>
+    <string name="hex_edit_done">%1$d bytes written</string>
+    <string name="hex_edit_failed">Could not edit the file</string>
 </resources>

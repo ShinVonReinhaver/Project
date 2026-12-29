@@ -106,6 +106,7 @@ internal class CloneController(
                     installSetDirectory = result.directory.absolutePath,
                 )
                 is CloneSetCloneResult.Failed -> UiMessage(R.string.msg_clone_failed)
+                else -> UiMessage(R.string.msg_clone_failed)
             }
             _state.update { it.copy(clone = null, message = message) }
             reloadAll()

@@ -483,4 +483,10 @@
     <string name="apk_info_signature_invalid">Tidak valid / tidak ditandatangani</string>
     <string name="apk_info_certificate">SHA-256 sertifikat penanda tangan</string>
     <string name="apk_info_schemes">Skema tanda tangan</string>
+    <string name="hex_edit_title">Edit byte</string>
+    <string name="hex_edit_offset">Offset (desimal)</string>
+    <string name="hex_edit_bytes">Byte baru (hex)</string>
+    <string name="hex_edit_warning">Ini menimpa byte langsung di file. Simpan cadangan.</string>
+    <string name="hex_edit_done">%1$d byte ditulis</string>
+    <string name="hex_edit_failed">File gagal diedit</string>
 </resources>

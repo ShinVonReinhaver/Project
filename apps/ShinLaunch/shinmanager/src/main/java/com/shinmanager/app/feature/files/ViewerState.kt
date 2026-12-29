@@ -1,6 +1,7 @@
 package com.shinmanager.app.feature.files
 
 import android.graphics.Bitmap
+import com.shinmanager.app.feature.files.domain.DatabaseTablePreview
 import com.shinmanager.app.feature.files.domain.DexMetadata
 import com.shinmanager.app.feature.files.domain.SaveProblem
 import com.shinmanager.app.feature.files.domain.TextDocument
