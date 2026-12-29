@@ -196,12 +196,15 @@ object AdvancedArchiveEngine {
                         copyToArchive(input, state) { buffer, count -> seven.write(buffer, 0, count) }
                     }
                     state.files++
+                    seven.closeArchiveEntry()
                 } else if (file.isDirectory) {
+                    seven.closeArchiveEntry()
                     state.folders++
                     val children = file.listFiles() ?: throw IOException("Cannot list ${file.path}")
                     children.sortedBy { it.name }.forEach { child -> add(child, "$name/${child.name}", depth + 1) }
+                } else {
+                    seven.closeArchiveEntry()
                 }
-                seven.closeArchiveEntry()
             }
             sources.forEach { source -> add(source, source.name, 1) }
         }
@@ -233,12 +236,15 @@ object AdvancedArchiveEngine {
                         copyToArchive(input, state) { buffer, count -> tar.write(buffer, 0, count) }
                     }
                     state.files++
+                    tar.closeArchiveEntry()
                 } else if (file.isDirectory) {
+                    tar.closeArchiveEntry()
                     state.folders++
                     val children = file.listFiles() ?: throw IOException("Cannot list ${file.path}")
                     children.sortedBy { it.name }.forEach { child -> add(child, "$name/${child.name}", depth + 1) }
+                } else {
+                    tar.closeArchiveEntry()
                 }
-                tar.closeArchiveEntry()
             }
             sources.forEach { source -> add(source, source.name, 1) }
             tar.finish()

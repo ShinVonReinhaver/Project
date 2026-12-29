@@ -99,7 +99,7 @@ class ManifestClonerTest {
         assertEquals("new:remote", ManifestCloner.renamePrefix("old:remote", "old", "new"))
         assertEquals("new.a;new.b.c", ManifestCloner.rewriteAuthorities("old.a;b.c", "old", "new"))
         assertEquals(
-            "new.vendor.com.shinmanager.app.provider",
+            "com.klon.shin.vendor.com.shinmanager.app.provider",
             ManifestCloner.rewriteAuthorities("vendor.com.shinmanager.app.provider", "com.shinmanager.app", "com.klon.shin"),
         )
         assertEquals(

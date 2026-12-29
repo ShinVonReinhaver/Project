@@ -216,7 +216,7 @@ fun ToolsWebScreen(onClose: () -> Unit) {
                         }
 
                         override fun shouldOverrideUrlLoading(
-                            view: WebView?,
+                            view: WebView,
                             request: WebResourceRequest,
                         ): Boolean {
                             val uri = request.url

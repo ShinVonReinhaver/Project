@@ -49,6 +49,7 @@ class ApkSetInspectorTest {
             )
         }
         if (versionCode != null) {
+            doc.findAttribute(root, "versionCode")?.let { root.attributes.remove(it) }
             root.attributes += AxmlAttribute(
                 namespace = doc.addString(AxmlDocument.ANDROID_NS),
                 name = doc.addString("versionCode"),

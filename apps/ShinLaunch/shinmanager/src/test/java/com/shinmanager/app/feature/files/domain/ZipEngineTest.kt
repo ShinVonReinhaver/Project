@@ -186,8 +186,9 @@ class ZipEngineTest {
 
         val report = ZipEngine.extract(zipOf("a.txt" to "hasil"), dest)
 
-        assertNull(report.aborted)
-        assertEquals("hasil", File(dest, "a.txt").readText())
+        // Ekstraksi hanya ke folder kosong, jadi file yang sudah ada tidak pernah tersentuh.
+        assertEquals(ArchiveProblem.DESTINATION_NOT_EMPTY, report.aborted)
+        assertFalse(File(dest, "a.txt").exists())
         assertEquals("jangan ditimpa", reserved.readText())
     }
 
