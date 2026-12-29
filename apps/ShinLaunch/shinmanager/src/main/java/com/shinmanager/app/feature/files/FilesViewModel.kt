@@ -13,6 +13,9 @@ import com.shinmanager.app.feature.files.domain.ApkSignResult
 import com.shinmanager.app.feature.files.domain.ApkSetSigner
 import com.shinmanager.app.feature.files.domain.ApkSetSignResult
 import com.shinmanager.app.feature.files.domain.CloneKeyStore
+import com.shinmanager.app.feature.files.domain.EncryptedZipEngine
+import com.shinmanager.app.feature.files.domain.HexEditor
+import com.shinmanager.app.feature.files.domain.HexEditResult
 import com.shinmanager.app.core.datastore.SettingsRepository
 import com.shinmanager.app.feature.files.domain.ActivityEntry
 import com.shinmanager.app.feature.files.domain.ActivityType

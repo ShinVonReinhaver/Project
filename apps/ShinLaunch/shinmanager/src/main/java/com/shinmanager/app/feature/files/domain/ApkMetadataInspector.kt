@@ -50,7 +50,7 @@ object ApkMetadataInspector {
                     element?.let { doc.findAttribute(it, name)?.let(doc::stringValue) }
                         ?: element?.let { doc.findAttribute(it, name)?.data?.takeIf { data -> data != -1 }?.toString() }
                 val permissions = nodes.asSequence()
-                    .filter { doc.elementName(it.element).startsWith("uses-permission") }
+                    .filter { doc.elementName(it.element)?.startsWith("uses-permission") == true }
                     .mapNotNull { doc.findAttribute(it.element, "name")?.let(doc::stringValue) }
                     .distinct()
                     .take(MAX_LIST_ITEMS)

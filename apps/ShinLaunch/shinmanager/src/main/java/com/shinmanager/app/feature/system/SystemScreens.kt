@@ -152,6 +152,7 @@ private fun activityRes(type: ActivityType): Int = when (type) {
     ActivityType.APK_CLONE -> R.string.activity_apk_clone
     ActivityType.APK_SIGN -> R.string.activity_apk_sign
     ActivityType.TEXT_SAVE -> R.string.activity_text_save
+    ActivityType.HEX_EDIT -> R.string.activity_hex_edit
 }
 
 // ============================================================ cadangan

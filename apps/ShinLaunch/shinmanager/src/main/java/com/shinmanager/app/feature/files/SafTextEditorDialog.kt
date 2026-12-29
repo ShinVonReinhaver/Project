@@ -1,6 +1,7 @@
 package com.shinmanager.app.feature.files
 
 import android.net.Uri
+import com.shinmanager.app.R
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth

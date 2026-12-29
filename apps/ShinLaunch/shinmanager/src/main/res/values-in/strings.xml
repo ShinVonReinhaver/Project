@@ -489,4 +489,7 @@
     <string name="hex_edit_warning">Ini menimpa byte langsung di file. Simpan cadangan.</string>
     <string name="hex_edit_done">%1$d byte ditulis</string>
     <string name="hex_edit_failed">File gagal diedit</string>
+    <string name="edit_hex">Edit byte</string>
+    <string name="activity_hex_edit">Mengedit byte file</string>
+    <string name="clone_p_manifest_too_large">Manifest APK terlalu besar untuk diproses.</string>
 </resources>

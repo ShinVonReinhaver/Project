@@ -21,6 +21,7 @@ enum class ActivityType {
     APK_CLONE,
     APK_SIGN,
     TEXT_SAVE,
+    HEX_EDIT,
 }
 
 /**

@@ -490,4 +490,6 @@
     <string name="hex_edit_warning">This overwrites bytes in the file directly. Keep a backup.</string>
     <string name="hex_edit_done">%1$d bytes written</string>
     <string name="hex_edit_failed">Could not edit the file</string>
+    <string name="edit_hex">Edit bytes</string>
+    <string name="activity_hex_edit">Edited file bytes</string>
 </resources>
