@@ -3,7 +3,7 @@ package id.shinlaunch.domain
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-class SyncMathTest {
+class SyncDecisionTest {
     @Test
     fun firstCloudBackupUploadsWhenNoRemoteFileExists() {
         assertEquals(SyncDecision.UPLOAD, SyncMath.decide(null, 0L, 0L, 0L))
